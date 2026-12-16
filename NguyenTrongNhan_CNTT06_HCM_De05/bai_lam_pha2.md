@@ -10,7 +10,8 @@
 ## 4.6. Khách rời hàng chờ
 
 > Chấm trực tiếp trên file glowhair/hang_doi.py (phương thức roi_hang).
-
+ 
+ 
 - [x] roi_hang
 
 ## 4.7. Kiểm thử roi_hang với pytest

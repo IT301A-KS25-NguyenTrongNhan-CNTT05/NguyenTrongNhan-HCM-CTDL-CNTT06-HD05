@@ -14,7 +14,8 @@ def test_roi_khach_cuoi_hang():
 
     # Khách cuối hàng ("KH03") rời đi
     ket_qua = q.roi_hang("KH03")
-
+ 
+ 
     assert ket_qua is True
     assert q.to_list() == ["KH01", "KH02"]
     assert q.size() == 2

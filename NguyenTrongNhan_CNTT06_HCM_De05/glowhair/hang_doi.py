@@ -64,6 +64,7 @@ class LinkedQueue:
         return self._size
 
 
+
     def roi_hang(self, value):
         """PHA 2 (Mục 4.6). Khách có mã khách value rời hàng: bỏ node đầu tiên có giá trị value.
         Có thì trả True, không có thì trả False và hàng giữ nguyên."""
