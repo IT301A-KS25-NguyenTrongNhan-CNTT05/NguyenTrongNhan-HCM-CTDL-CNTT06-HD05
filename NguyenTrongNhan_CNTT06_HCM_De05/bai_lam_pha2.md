@@ -3,9 +3,9 @@
 - **Mã đề:** 05
 - **Họ tên:** Nguyễn Trọng Nhân 
 - **Lớp:**CNTT06
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link repository:**https://github.com/IT301A-KS25-NguyenTrongNhan-CNTT05/NguyenTrongNhan-HCM-CTDL-CNTT06-HD05
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**Gemini
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/tpVqqVcNum5R
 
 ## 4.6. Khách rời hàng chờ
 

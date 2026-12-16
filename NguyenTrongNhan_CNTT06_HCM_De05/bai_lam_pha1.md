@@ -3,7 +3,7 @@
 - **Mã đề:** 05
 - **Họ tên:** Nguyễn Trọng Nhân 
 - **Lớp:**CNTT06
-- **Link repository:https://github.com/IT301A-KS25-NguyenTrongNhan-CNTT05/HCM-CTDL-CNTT06-HD05
+- **Link repository:https://github.com/IT301A-KS25-NguyenTrongNhan-CNTT05/NguyenTrongNhan-HCM-CTDL-CNTT06-HD05
 - **Hệ điều hành (Windows/macOS):**Windows
 - **Phiên bản Python (gõ `python --version`):3.14.5
 
